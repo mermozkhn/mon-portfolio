@@ -20,7 +20,6 @@ const routes: RoutesConfig = {
   "/": true,
   "/about": true,
   "/work": true,
-  "/blog": true,
   "/gallery": true,
 };
 
@@ -187,17 +186,17 @@ const mailchimp: MailchimpConfig = {
 // default schema data
 const schema: SchemaConfig = {
   logo: "",
-  type: "Organization",
-  name: "Once UI",
+  type: "Portfolio",
+  name: "Mozzy's Portfolio",
   description: home.description,
-  email: "lorant@once-ui.com",
+  email: "mermozkhn@gmail.com",
 };
 
 // social links
 const sameAs: SameAsConfig = {
-  threads: "https://www.threads.com/@once_ui",
-  linkedin: "https://www.linkedin.com/company/once-ui/",
-  discord: "https://discord.com/invite/5EyAQ4eNdS",
+  threads: "",
+  linkedin: "https://www.linkedin.com/in/mermoz-kanhonou/",
+  discord: "",
 };
 
 // social sharing configuration for blog posts
