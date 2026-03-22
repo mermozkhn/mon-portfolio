@@ -13,7 +13,7 @@ const person: Person = {
   lastName: "KANHONOU",
   name: `Gilles Mermoz KANHONOU`,
   role: "Ingénieur Full Stack ",
-  avatar: "/images/avatar.jfif",
+  avatar: "/images/avatar.jpeg",
   email: "mermozkhn@gmail.com",
   location: "Europe/Paris", // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
   languages: ["Anglais", "Français"], // optional: Leave the array empty if you don't want to display languages
@@ -109,11 +109,12 @@ const about: About = {
     description: (
       <>
         Mermoz est un ingénieur full stack basé à Paris/Rouen spécialisé en
-        développement dʼapplications web avec Angular, React, Java Spring Boot,
+        développement web/logiciel avec Angular, React, Java Spring Boot,
         C#/.NET et Node.js/Nest.js. Passionné par la transformation des défis
         complexes en solutions de design simples et élégantes, mon travail
-        couvre les interfaces numériques, les expériences interactives,et la
-        convergence du design et de la technologie.
+        couvre les interfaces numériques typées, les expériences interactives, et la
+        convergence du design et de la technologie. Habitué aux environnements critiques 
+        à forte exigence de sécurité, de performance et de maintenabilité du code.
       </>
     ),
   },
@@ -198,7 +199,7 @@ const about: About = {
         images: [
           // optional: leave the array empty if you don't want to display images
           {
-            src: "/images/projects/project-01/cover-01.jpg",
+            src: "/images/projects/project-01/image001.png",
             alt: "Once UI Project",
             width: 16,
             height: 9,
@@ -241,7 +242,14 @@ const about: About = {
             et du temps de récupération des données.
           </>,
         ],
-        images: [],
+        images: [
+           {
+            src: "/images/projects/project-01/image005.png",
+            alt: "Once UI Project",
+            width: 16,
+            height: 9,
+          },
+        ],
       },
       {
         company: "OKA PARTNERS SARL",

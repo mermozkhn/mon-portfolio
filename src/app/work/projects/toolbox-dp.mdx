@@ -3,42 +3,44 @@ title: "Toolbox DP"
 publishedAt: "2025-12-17"
 summary: "Boîte à outil qui a pour but de faciliter l'accès aux différents référentiels du site aux pilotes de projets dans le nucléaire."
 images:
-  - "/images/projects/project-01/cover-02.jpg"
-  - "/images/projects/project-01/image-03.jpg"
+  - "/images/projects/project-01/image001.png"
+  - "/images/projects/project-01/image002.png"
+  - "/images/projects/project-01/image003.png"
+  - "/images/projects/project-01/image004.png"
 team:
-  - name: "John Doe"
-    role: "Software Engineer"
-    avatar: "/images/avatar.jpg"
-    linkedIn: "https://www.linkedin.com/company/once-ui/"
 link: ""
----
 
 ## Overview
 
-In this project, I focused on automating the often tedious design handover process. The goal was to create a pipeline that converts Figma designs directly into clean, production-ready code. By integrating design tokens, component libraries, and automated workflows, this solution significantly reduced the time spent on translating design assets into code, while maintaining design consistency across the product.
+Lors de mon expérience chez Orano (site de La Hague), j’ai travaillé sur la conception et le développement d’un outil métier destiné à accompagner les pilotes de projets dans le secteur nucléaire.
+L’objectif principal était de simplifier l’accès à des données opérationnelles complexes, d’améliorer les processus de prise de décision et de renforcer la fiabilité des traitements dans un environnement fortement contraint.
+Ce projet m’a amené à concevoir une application web robuste, performante et adaptée aux exigences élevées du domaine.
+
 
 ## Key Features
 
-- **Figma Plugin Integration**: Developed a custom Figma plugin that extracts design tokens such as colors, typography, and spacing values, and exports them in a format compatible with our codebase.
-- **Code Generation**: Integrated an automated process that translates Figma components into React code using a combination of design tokens and pre-built component templates. This allowed developers to focus more on logic and less on repetitive UI coding.
-- **Continuous Sync**: Established a CI/CD pipeline that continuously synchronizes design changes from Figma to the codebase, ensuring design updates are reflected instantly without manual intervention.
-- **Scalable Design System**: Leveraged a design system that remains the single source of truth for both designers and developers, making it easy to maintain consistency even as the product evolves.
+- **Outil métier dédié**: Conception d’une boîte à outils centralisée permettant aux pilotes de projets d’accéder plus facilement à plusieurs référentiels et données critiques.
+- **Implémentation de logique métier complexe**: Développement d’une logique métier fiable et sécurisée, conforme aux exigences du secteur nucléaire (traçabilité, cohérence des données, gestion des erreurs).
+- **Full Project Lifecycle Ownership**: Prise en charge de l’ensemble du projet : Analyse des besoins, Conception technique, Développement, Tests unitaires et d’intégration, Déploiement via CI/CD.
+- **Architecture front-end scalable**: Mise en place de composants réutilisables et maintenables pour faciliter l’évolution du produit.
 
 ## Technologies Used
 
-- **Figma API**: For extracting design tokens and component data directly from the Figma designs.
-- **React and Next.js**: For building the front-end codebase with clean, reusable components.
-- **Styled-Components**: For managing styles dynamically using design tokens.
-- **GitHub Actions**: For automating the pipeline and syncing design changes to the repository.
+- **React and TypeScript**: développement d’une interface robuste, typée et réutilisable.
+- **CI/CD pipelines**: automatisation du build, des tests et du déploiement.
+- **APIs & données internes**: intégration des données métier.
+- **Outils de test**: validation de la stabilité et de la fiabilité.
 
 ## Challenges and Learnings
 
-One of the biggest challenges was ensuring that the generated code was clean and maintainable. This involved setting up intelligent mapping between Figma components and React code structures, as well as managing edge cases like responsive design and conditional rendering. Additionally, the continuous synchronization required a robust error-handling system to prevent conflicts during development.
+L’un des principaux défis a été de traduire des besoins métier complexes en logique applicative fiable, dans un contexte où la moindre erreur peut avoir des impacts importants.
+J’ai également dû travailler sur l’optimisation des performances, en manipulant des volumes de données conséquents et en améliorant les temps d’accès.
+Ce projet m’a permis de renforcer mes compétences en : conception d’applications critiques, gestion des données complexes, rigueur et qualité logicielle
 
 ## Outcome
 
-The automated Figma to code pipeline has streamlined the handoff process, cutting down design-to-development time by 40%. Designers now have more confidence that their designs will be accurately translated into code, and developers can focus on more complex logic and feature development. This project has proven the value of automation in bridging the gap between design and development.
+La solution développée a permis de : améliorer significativement l’accès aux données, renforcer la fiabilité des traitements, augmenter la productivité des utilisateurs
+Avec un impact mesurable de : +40 % de performance et réduction des pertes de données de 15 %
+Ce projet illustre concrètement l’importance d’outils bien conçus dans des environnements industriels exigeants.
 
 ---
-
-This project demonstrates your ability to leverage automation and streamline workflows, which is highly relevant for design engineering portfolios focused on efficiency and innovation.
