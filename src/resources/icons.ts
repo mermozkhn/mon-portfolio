@@ -51,6 +51,8 @@ import {
   SiJira,
   SiAnsible,
   SiSupabase,
+  SiMongodb,
+  SiOracle,
 } from "react-icons/si";
 
 import {
@@ -116,6 +118,8 @@ export const iconLibrary: Record<string, IconType> = {
   mysql: SiMysql,
   junit: SiJunit5,
   hibernate: SiHibernate,
+  Mongodb: SiMongodb,
+  oracle: SiOracle,
   cicd: SiGithubactions, // représentation CI/CD
   cloud: HiOutlineGlobeAsiaAustralia, // fallback générique cloud
   api: HiOutlineLink, // API REST

@@ -44,7 +44,7 @@ const social: Social = [
   {
     name: "Instagram",
     icon: "instagram",
-    link: "https://www.instagram.com/oh_thatsmozzy/",
+    link: "",
     essential: false,
   },
   {
@@ -66,14 +66,14 @@ const home: Home = {
     display: true,
     title: (
       <Row gap="12" vertical="center">
-        <strong className="ml-4">Mozzy's Portfolio</strong>{" "}
+        <strong className="ml-4">Voir</strong>{" "}
         <Line background="brand-alpha-strong" vert height="20" />
         <Text marginRight="4" onBackground="brand-medium">
-          Featured work
+          CV (Curriculum Vitae)
         </Text>
       </Row>
     ),
-    href: "/work/building-once-ui-a-customizable-design-system",
+    href: "https://cvdesignr.com/p/67b87b69146e8",
   },
   subline: (
     <>
@@ -328,14 +328,7 @@ const about: About = {
           },
         ],
         // optional: leave the array empty if you don't want to display images
-        images: [
-          {
-            src: "/images/projects/project-01/cover-02.jpg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
-        ],
+        images: [],
       },
       {
         title: "Back-end",
@@ -356,11 +349,11 @@ const about: About = {
             icon: "csharp",
           },
           {
-            name: "Node.js",
-            icon: "nodejs",
+            name: "Node",
+            icon: "node",
           },
           {
-            name: "API REST",
+            name: "API",
             icon: "api",
           },
           {
@@ -377,14 +370,7 @@ const about: About = {
           },
         ],
         // optional: leave the array empty if you don't want to display images
-        images: [
-          {
-            src: "/images/projects/project-01/cover-03.jpg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
-        ],
+        images: [],
       },
       {
         title: "API & Architecture",
@@ -407,6 +393,10 @@ const about: About = {
           {
             name: "Microservices",
             icon: "microservices",
+          },
+           {
+            name: "Postman",
+            icon: "postman",
           },
           {
             name: "Architecture modulaire",
@@ -441,28 +431,12 @@ const about: About = {
             icon: "docker",
           },
           {
-            name: "SonarQube",
-            icon: "sonarqube",
-          },
-          {
             name: "CircleCI",
             icon: "circleci",
           },
           {
             name: "Jira",
             icon: "jira",
-          },
-          {
-            name: "CI/CD",
-            icon: "cicd",
-          },
-          {
-            name: "Postman",
-            icon: "postman",
-          },
-          {
-            name: "Trello",
-            icon: "trello",
           },
         ],
       },
@@ -489,8 +463,12 @@ const about: About = {
             icon: "hibernate", // JPA via Hibernate
           },
           {
-            name: "Hibernate",
-            icon: "hibernate",
+            name: "MongoDB",
+            icon: "Mongodb",
+          },
+          {
+            name: "Oracle",
+            icon: "oracle",
           },
         ],
       },
@@ -515,6 +493,10 @@ const about: About = {
           {
             name: "Revue de code",
             icon: "codeReview",
+          },
+          {
+            name: "Trello",
+            icon: "trello",
           },
         ],
       },
