@@ -13,6 +13,8 @@ import {
 } from "@once-ui-system/core";
 import { home, about, person, baseURL, routes } from "@/resources";
 import { Projects } from "@/components/work/Projects";
+import { Analytics } from "@vercel/analytics/next";
+
 
 export async function generateMetadata() {
   return Meta.generate({
@@ -81,6 +83,7 @@ export default function Home() {
         <Projects range={[1, 1]} />
       </RevealFx>
       <Projects range={[2]} />
+      <Analytics />
     </Column>
   );
 }

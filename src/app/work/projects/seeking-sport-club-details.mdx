@@ -1,0 +1,42 @@
+---
+title: "Site de recherche de club de sport en France"
+publishedAt: "2024-04-08"
+summary: "Plateforme complète de recherche de clubs de sport en France."
+images:
+  - "/images/projects/project-01/image016.jpg"
+  - "/images/projects/project-01/image017.jpg"
+  - "/images/projects/project-01/image018.jpg"
+team:
+  - name: "Mermoz KANHONOU"
+    avatar: "/images/avatar.jpeg"
+    linkedIn: "https://www.linkedin.com/mermoz-kanhonou/"
+
+---
+
+## Overview
+
+Développement d'une plateforme complète de recherche de clubs de sport en France. Le système s'appuie sur les données officielles de Data.gouv.fr pour offrir un annuaire précis et géolocalisé des clubs et fédérations sportives.
+
+## Key Features
+
+- **Pipeline d'Ingestion de Données (ETL)** : Conception d'un moteur Java dédié à l'extraction, la transformation et le chargement (ETL) de fichiers XML et CSV. Ce module traite les données massives de l'Open Data français pour alimenter une base de données SQL structurée et optimisée.
+- **Plateforme Web Recherche & Cartographie** : Mise en place d'une interface utilisateur intuitive en Java JEE / JSP. L'application permet une recherche multicritères et intègre l'API OpenStreetMap pour une géolocalisation précise des clubs sur tout le territoire national.
+- **Client Lourd d'Administration** : Développement d'une application Java desktop (GUI) pour la gestion interne de la base de données. Utilisant les patterns DAO (Data Access Object) et Model, cette interface permet aux administrateurs de mettre à jour les infos des clubs sans manipuler de code SQL.
+- **Échanges de Données Dynamiques** : Utilisation du format JSON et de JavaScript pour assurer une communication fluide entre le front-end et le serveur, permettant des mises à jour de contenu asynchrones sans recharger la page.
+
+## Technologies Used
+
+- **Backend** : Java JEE (tomcat 10), Servlets, JSP (Architecture MVC).
+- **Frontend** : JavaScript, HTML5, CSS3, Bootstrap, JSON.
+- **Base de données** : SQL (MySQL) avec gestion via JDBC et Pattern DAO.
+- **Outils & APIs** : API OpenStreetMap (Leaflet), Parsing XML/CSV (Java).
+- **Client Lourd** : Java Swing/AWT pour l'interface d'administration.
+
+## Challenges and Learnings
+
+Le principal défi a été la normalisation des données. Les fichiers sources (CSV/XML) provenant de différentes fédérations n'avaient pas toujours le même format. J'ai dû mettre en place des algorithmes de filtrage robustes pour garantir l'intégrité de la base de données SQL.
+Un autre point clé a été l'intégration de la cartographie dynamique : apprendre à traduire des coordonnées géographiques issues de la base de données en marqueurs interactifs sur une carte via JavaScript a été une expérience très enrichissante.
+
+## Outcome
+
+Le projet offre une solution "clé en main" : un outil de recherche puissant pour le grand public et une interface d'administration simplifiée pour les gestionnaires. La séparation claire entre le client web et le client lourd assure une sécurité et une maintenabilité optimales du système.
